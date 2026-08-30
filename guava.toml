@@ -1,0 +1,4 @@
+[project]
+name = "guava-guard"
+base_image = "python-sandbox:3.14"
+entrypoint = "main.py"
